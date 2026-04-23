@@ -116,4 +116,4 @@ LeadFlow AI é uma plataforma de qualificação de leads de alta performance pro
 
 ## ✍️ Credits / Créditos
 
-Developed with ❤️ by [Breno-devs](https://github.com/breno-devs)
+Developed by [Breno-devs](https://github.com/breno-devs)
