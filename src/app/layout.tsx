@@ -50,8 +50,8 @@ export default function RootLayout({
         >
           <div className="relative z-10">{children}</div>
           <Toaster />
+          <Analytics />
         </ThemeProvider>
-        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
